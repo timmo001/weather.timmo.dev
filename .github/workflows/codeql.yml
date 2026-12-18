@@ -26,4 +26,4 @@ permissions:
 
 jobs:
   codeql-analyze-javascript:
-    uses: timmo001/workflows/.github/workflows/codeql-javascript.yml@de4221cd9b24ad3d61aa1db87b6e4864cf56d5a1 # 20261027.0
+    uses: timmo001/workflows/.github/workflows/codeql-javascript.yml@ec83ce0c29daba5e0b7beac14cf27ec2f2b814ec # 20261215.0
