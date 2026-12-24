@@ -1,10 +1,11 @@
 # weather.timmo.dev
 
+> [!IMPORTANT]
+> This project has been retired. The site at weather.timmo.dev is being taken down, and this repository is archived, so there will be no more updates or support. Feel free to fork it and run your own.
+
 A web application that displays the current weather and forecast for a given location.
 
 Weather data is provided by the [Tomorrow.io](https://www.tomorrow.io/) API. Their weather data sources can be found [here](https://app.tomorrow.io/tomorrow-data-sources).
-
-You can visit the site [here](https://weather.timmo.dev)
 
 ## Features
 
